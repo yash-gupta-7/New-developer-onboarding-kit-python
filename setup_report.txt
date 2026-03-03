@@ -1,0 +1,36 @@
+=== Developer Onboarding Check ===
+Generated: 2026-03-02 22:06:36
+
+[PASS] Python version: 3.13.9 (>= 3.10 required)
+[PASS] Virtual environment: Active (onboarding_env)
+[PASS] pylint installed: version 4.0.5
+[PASS] black installed: version 26.1.0
+[PASS] Internet connectivity: OK
+[PASS] numpy installed: version 2.4.2
+---
+Result: 6/6 checks passed ✓
+Report saved to: setup_report.txt
+
+=== Installed Packages ===
+Package            Version
+------------------ ---------
+astroid            4.0.4
+black              26.1.0
+certifi            2026.2.25
+charset-normalizer 3.4.4
+click              8.3.1
+dill               0.4.1
+idna               3.11
+isort              8.0.1
+mccabe             0.7.0
+mypy_extensions    1.1.0
+numpy              2.4.2
+packaging          26.0
+pathspec           1.0.4
+pip                25.2
+platformdirs       4.9.2
+pylint             4.0.5
+pytokens           0.4.1
+requests           2.32.5
+tomlkit            0.14.0
+urllib3            2.6.3
